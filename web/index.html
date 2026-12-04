@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#FAFAF8">
+  <meta name="description" content="Connect your yearly goals to a realistic daily plan. A personal task planner for the web.">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>another task manager</title>
+  <style>
+    html,body{margin:0;background:#fafaf8;color:#222f28;font-family:Arial,sans-serif}
+    #loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:12px}
+    #loading img{width:48px;height:auto;margin:0 auto}#loading strong{font-size:20px;letter-spacing:-.6px}#loading p{font-size:13px;color:#727b74}
+  </style>
+</head>
+<body>
+  <div id="loading" role="status"><img src="icon.svg" alt="ATM Ascent logo"><strong>another task manager.</strong><p>A little clarity for your day.</p></div>
+  <script>
+    window.addEventListener('flutter-first-frame',function(){document.getElementById('loading')?.remove();});
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

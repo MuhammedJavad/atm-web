@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+./scripts/flutter analyze
+./scripts/flutter test --coverage
+./scripts/flutter build web --no-web-resources-cdn
